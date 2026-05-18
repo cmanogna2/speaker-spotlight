@@ -21,4 +21,4 @@ Add your Vercel deployment URL here after deployment.
 
 Example:
 
-https://speaker-spotlight.vercel.app
+https://vercel.com/cmanogna2-6230s-projects/speaker-spotlight/BQxmU8cA1S1YQNiP2ETf95BBVjgg
